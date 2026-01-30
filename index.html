@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="maindiv">
+<img src="Partly-cloudyhot-weather.webp" alt="">
+    <input id="input" type="text" placeholder="Enter city name" />
+    <button onclick="getWeather()" class="btn">Search</button>
+
+
+    <div class="container">
+        <div class="card">
+            <h2 id="city"></h2>
+
+            <h1 id="temp">--°C</h1>
+            <p id="condition">---</p>
+
+            <div class="details">
+                <span id="humidity">💧 --%</span>
+                <span id="wind">🌬 -- km/h</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
